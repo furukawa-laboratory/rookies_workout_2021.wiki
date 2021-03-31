@@ -1,8 +1,8 @@
 3ヶ月コースのメニュー
 
 ## 前半
-- Git/GitHub
 - 環境構築
+- Git/GitHub
 - Python 講習
 - 線形回帰
 - PCA
