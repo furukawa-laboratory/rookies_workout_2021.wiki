@@ -8,3 +8,5 @@
 - [数式集](https://github.com/furukawa-laboratory/three_months_course_2020/blob/master/Lecture_Core_technic_flab/Lecture_SOM/SOM.pdf)  
   実装する際はこちらを参考にしてください．
 - [2020年度の座学会資料](https://scrapbox.io/furukawa-lab/多様体モデリング入門その2・SOM_~座学会5日目~)
+- [SOM のサンプル実行環境](https://github.com/furukawa-laboratory/rookies_workout_2021/tree/main/som/sample)  
+  （som.py の中身はできれば見ないでください）
