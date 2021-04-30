@@ -7,7 +7,7 @@
 1. Python 講習
 1. 線形回帰
 1. PCA
-1. SOM
+1. [[SOM|SOM]]
 1. UKR
 1. 中間発表
 
