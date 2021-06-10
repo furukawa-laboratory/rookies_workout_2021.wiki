@@ -4,9 +4,9 @@
   コメントも受付中です！
 - 説明に使用した Jamboard
   - [UKR 講座 2021_1](https://jamboard.google.com/d/1fsmZeEi_OMKqoYbGGjGEqLkIHoxBWasY5z3cIBcxPeI/edit?usp=sharing)
-- [数式集]()  
+- [数式集](https://github.com/furukawa-laboratory/rookies_workout_2021/blob/09a2c69416cb655c97bf1e35a80f5608ad991fd9/ukr/UKR_formula.pdf)  
   実装する際はこちらを参考にしてください．
-- [UKR のサンプル実行環境]()  
+- [UKR のサンプル実行環境](https://github.com/furukawa-laboratory/rookies_workout_2021/tree/09a2c69416cb655c97bf1e35a80f5608ad991fd9/ukr/sample)  
   （ukr_\*.py の中身はできれば見ずに作ってみてください）
 - 論文
   - [Variants of unsupervised kernel regression: General cost functions](https://www.sciencedirect.com/science/article/abs/pii/S0925231206004802)  
