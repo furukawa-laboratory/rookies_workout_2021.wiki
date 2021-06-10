@@ -12,3 +12,4 @@
   - [Variants of unsupervised kernel regression: General cost functions](https://www.sciencedirect.com/science/article/abs/pii/S0925231206004802)  
   是非読んで理解を深めてください
     - [そのScrapboxページ](https://scrapbox.io/furukawa-lab/Variants_of_unspervised_kernel_regresson:_General_cost_function(2007))
+- [目的関数の微分式の導出](https://github.com/furukawa-laboratory/KSE/blob/master/documents/folulary/kse%E5%85%AC%E5%BC%8F%E9%9B%86%E3%81%A8%E6%A4%9C%E7%AE%971.pdf)
