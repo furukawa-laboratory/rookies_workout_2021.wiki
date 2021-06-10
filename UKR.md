@@ -8,6 +8,7 @@
   実装する際はこちらを参考にしてください．
 - [UKR のサンプル実行環境](https://github.com/furukawa-laboratory/rookies_workout_2021/tree/09a2c69416cb655c97bf1e35a80f5608ad991fd9/ukr/sample)  
   （ukr_\*.py の中身はできれば見ずに作ってみてください）
-- 論文
+- UKRの論文（UKRの中だと三番目の論文）
   - [Variants of unsupervised kernel regression: General cost functions](https://www.sciencedirect.com/science/article/abs/pii/S0925231206004802)  
   是非読んで理解を深めてください
+    - [そのScrapboxページ](https://scrapbox.io/furukawa-lab/Variants_of_unspervised_kernel_regresson:_General_cost_function(2007))
