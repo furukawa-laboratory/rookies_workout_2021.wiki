@@ -2,7 +2,12 @@
 
 - [06/09 実施の田中による解説スライド](https://docs.google.com/presentation/d/11tlyfKP4JmMHCghciMhyrmxJG4OSWiR9v4PChyXn1Sk/edit?usp=sharing)  
   コメントも受付中です！
-- [~~数式集~~]()  
+- 説明に使用した Jamboard
+  - [UKR 講座 2021_1](https://jamboard.google.com/d/1fsmZeEi_OMKqoYbGGjGEqLkIHoxBWasY5z3cIBcxPeI/edit?usp=sharing)
+- [数式集]()  
   実装する際はこちらを参考にしてください．
-- [~~UKR のサンプル実行環境~~]()  
-  （ukr_\*.py の中身はできれば見ないでください）
+- [UKR のサンプル実行環境]()  
+  （ukr_\*.py の中身はできれば見ずに作ってみてください）
+- 論文
+  - [Variants of unsupervised kernel regression: General cost functions](https://www.sciencedirect.com/science/article/abs/pii/S0925231206004802)
+  是非読んで理解を深めてください
