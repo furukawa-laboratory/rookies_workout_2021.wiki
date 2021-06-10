@@ -9,5 +9,5 @@
 - [UKR のサンプル実行環境]()  
   （ukr_\*.py の中身はできれば見ずに作ってみてください）
 - 論文
-  - [Variants of unsupervised kernel regression: General cost functions](https://www.sciencedirect.com/science/article/abs/pii/S0925231206004802)
+  - [Variants of unsupervised kernel regression: General cost functions](https://www.sciencedirect.com/science/article/abs/pii/S0925231206004802)  
   是非読んで理解を深めてください
