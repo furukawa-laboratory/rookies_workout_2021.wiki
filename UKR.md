@@ -13,3 +13,4 @@
   １章と２章はUKRのことを知るにはいい教材だと思います．（３章以降はあんまり必須じゃないです．）是非読んで理解を深めてください
     - [そのScrapboxページ](https://scrapbox.io/furukawa-lab/Variants_of_unspervised_kernel_regresson:_General_cost_function(2007))
 - [目的関数の微分式の導出](https://github.com/furukawa-laboratory/KSE/blob/master/documents/folulary/kse%E5%85%AC%E5%BC%8F%E9%9B%86%E3%81%A8%E6%A4%9C%E7%AE%971.pdf)
+- [クロステストのサンプル](https://github.com/furukawa-laboratory/rookies_workout_2021/blob/32975668ecf7bb72912e186e5dc800b1613952fc/ukr/sample/cross_test.py)
