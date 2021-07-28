@@ -9,6 +9,16 @@
 
 もっとこんな資料ほしいなどあったら言ってください．
 
+### 進め方
+1. 岩崎さんの[コード](https://github.com/furukawa-laboratory/KSE/blob/master/lib/models/iwasaki/simplified/ukr_tf.py)を写経して，自動微分(Tensorflow)でUKRの自動微分を組む．
+2. TUKRを組む．組む際は上のUKRの自動微分のコードを基にするといいかも．
+3. 人工データを用いた検証<br>
+入力に鞍型の関係データ用いた検証を行う．鞍型の関係データは[somfのコード](https://github.com/furukawa-laboratory/somf/blob/master/libs/datasets/artificial/kura_tsom.py)のまずは5行目～22行目（欠損なしの場合）を参考に作るといい．
+4. クロステストを行う．
+
+
+
+
 
 
 
