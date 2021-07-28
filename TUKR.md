@@ -14,6 +14,7 @@
 2. TUKRを組む．組む際は上のUKRの自動微分のコードを基にするといいかも．
 3. 人工データを用いた検証<br>
 入力に鞍型の関係データ用いた検証を行う．鞍型の関係データは[somfのコード](https://github.com/furukawa-laboratory/somf/blob/master/libs/datasets/artificial/kura_tsom.py)のまずは5行目～22行目（欠損なしの場合）を参考に作るといい．これは理解できた方がいいと思うので，サポート必要だったら言ってください．
+4. 描画は観測空間と潜在空間2つは最低してください．余力があれば目的関数も．
 4. クロステストを行う．<br>
 自身で組んだ手動微分と自動微分でしたり，[岩崎さんのコード](https://github.com/furukawa-laboratory/KSE/blob/master/lib/models/iwasaki/simplified/tukr_tf.py)とするといい．
 （広渡もTensorflowで組んでみたいと思いますが．．）
@@ -23,9 +24,3 @@
 説明が必要だと思うので，viewer組むときになったら広渡に言ってください．
 
 
-
-
-
-
-
-　
