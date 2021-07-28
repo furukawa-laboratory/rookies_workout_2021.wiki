@@ -14,7 +14,13 @@
 2. TUKRを組む．組む際は上のUKRの自動微分のコードを基にするといいかも．
 3. 人工データを用いた検証<br>
 入力に鞍型の関係データ用いた検証を行う．鞍型の関係データは[somfのコード](https://github.com/furukawa-laboratory/somf/blob/master/libs/datasets/artificial/kura_tsom.py)のまずは5行目～22行目（欠損なしの場合）を参考に作るといい．
-4. クロステストを行う．
+4. クロステストを行う．<br>
+自身で組んだ手動微分と自動微分でしたり，[岩崎さんのコード](https://github.com/furukawa-laboratory/KSE/blob/master/lib/models/iwasaki/simplified/tukr_tf.py)とするといい．
+（広渡もTensorflowで組んでみたいと思いますが．．）
+5. (extra)実データで遊んでみる，<br>
+動物データや寿司データ，Nipsの文書単語データなど好きなデータを選ぶ.
+ポチポチできるviewr（[こんなの](http://www.brain.kyutech.ac.jp/~furukawa/tsom/multilevel/)）は[somfのtsom2_viewer](https://github.com/furukawa-laboratory/somf/blob/master/libs/visualization/tsom/tsom2_viewer.py)を参考にtukrに拡張するといい．<br>
+説明が必要だと思うので，viewer組むときになったら広渡に言ってください．
 
 
 
